@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="625.8" viewBox="0 0 860 625.8" role="img" aria-labelledby="t d">
-<title id="t">How an LLM feature answers a question: client, Node.js API, LLM agent, vector store, MongoDB and external APIs</title>
-<desc id="d">Step 1: A user asks a question. The Node.js API checks auth and rate limits first. Step 2: The API passes the question to the LLM agent, with the tools it is allowed to call. Step 3: The agent runs a vector search and pulls the most relevant chunks of knowledge (RAG). Step 4: When it needs live data, it calls tools: a MongoDB query or an external API. Step 5: The grounded answer streams back to the user, together with its sources.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="524" viewBox="0 0 860 524" role="img" aria-labelledby="t d">
+<title id="t">Map of work built by Sifat Ullah Sharkar: Prophit, an e-learning platform, a Bengali–English RAG system, a blockchain land registry, YOLO kidney stone detection and an IELTS Reading mock test</title>
+<desc id="d">Step 1: Prophit streams Polymarket odds over WebSockets, flags probability moves of 10%+, and sends email and SMS alerts. Step 2: An e-learning platform with subscription billing (bKash, Nagad, bank transfer), progress tracking over 226+ video lessons and single-device sessions. Step 3: A Bengali–English RAG system that answers questions over PDFs, with OCR fallback, ChromaDB vector search and chat memory. Step 4: A land registry on Ethereum where Solidity contracts keep records tamper-proof. My B.Sc. thesis, published in Land Use Policy (2024). Step 5: Kidney stone detection with a YOLO model trained on medical images. Hyperparameter tuning raised precision by 15%. Step 6: An IELTS Reading mock test in React and TypeScript: a 60-minute timer, 40 questions and automatic band scoring.</desc>
 <style>
 text{font-family:'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,'DejaVu Sans Mono',monospace}
 .title{font-size:19px;font-weight:700;fill:#e6edf3}
@@ -12,106 +12,122 @@ text{font-family:'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menl
 .capbox{fill:#12151a;stroke:#262b33}.step{font-size:12px;fill:#8b949e}
 .cap{font:14.5px 'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,'Helvetica Neue',sans-serif;fill:#e6edf3}
 .dot{fill:#3d4450}.dot-on{fill:#e6edf3}
-.progress{fill:#ffd166;transform-box:fill-box;transform-origin:left;animation:progress 3.6s linear infinite}
+.progress{fill:#ffd166;transform-box:fill-box;transform-origin:left;animation:progress 4.2s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-13}}@keyframes progress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@keyframes k0{0%,19.6%{opacity:1}20%,100%{opacity:0}}@keyframes k1{0%,20%{opacity:0}20.4%,39.6%{opacity:1}40%,100%{opacity:0}}@keyframes k2{0%,40%{opacity:0}40.4%,59.6%{opacity:1}60%,100%{opacity:0}}@keyframes k3{0%,60%{opacity:0}60.4%,79.6%{opacity:1}80%,100%{opacity:0}}@keyframes k4{0%,80%{opacity:0}80.4%,99.6%{opacity:1}100%,100%{opacity:0}}
-.k0{opacity:0;animation:k0 18s linear infinite}.k1{opacity:0;animation:k1 18s linear infinite}.k2{opacity:0;animation:k2 18s linear infinite}.k3{opacity:0;animation:k3 18s linear infinite}.k4{opacity:0;animation:k4 18s linear infinite}
+@keyframes k0{0%,16.3%{opacity:1}16.7%,100%{opacity:0}}@keyframes k1{0%,16.7%{opacity:0}17.1%,32.9%{opacity:1}33.3%,100%{opacity:0}}@keyframes k2{0%,33.3%{opacity:0}33.7%,49.6%{opacity:1}50%,100%{opacity:0}}@keyframes k3{0%,50%{opacity:0}50.4%,66.3%{opacity:1}66.7%,100%{opacity:0}}@keyframes k4{0%,66.7%{opacity:0}67.1%,82.9%{opacity:1}83.3%,100%{opacity:0}}@keyframes k5{0%,83.3%{opacity:0}83.7%,99.6%{opacity:1}100%,100%{opacity:0}}
+.k0{opacity:0;animation:k0 25.2s linear infinite}.k1{opacity:0;animation:k1 25.2s linear infinite}.k2{opacity:0;animation:k2 25.2s linear infinite}.k3{opacity:0;animation:k3 25.2s linear infinite}.k4{opacity:0;animation:k4 25.2s linear infinite}.k5{opacity:0;animation:k5 25.2s linear infinite}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}@media (prefers-reduced-motion:reduce){.k0{opacity:1}.progress{display:none}}
 </style>
 <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#2b313b"/></pattern></defs>
-<rect x=".75" y=".75" width="858.5" height="624.3" rx="16" fill="#1a1d24" stroke="#3a404b" stroke-width="1.5"/>
-<rect x="12" y="76" width="836" height="427.8" rx="10" fill="url(#dots)"/>
-<rect x="206.4" y="33" width="99.2" height="26" rx="5" fill="#ffd166"/>
-<text x="28" y="52" class="title" textLength="421.8" lengthAdjust="spacing" xml:space="preserve">Every answer is <tspan fill="#1c1f26">grounded</tspan> in real data</text>
-<path d="M191.5 149.2 L350.5 241" class="edge"/>
-<path d="M350.5 241 L509.5 332.8" class="edge"/>
-<path d="M509.5 332.8 L668.5 241" class="edge"/>
-<path d="M509.5 332.8 L668.5 424.6" class="edge"/>
-<path d="M509.5 332.8 L350.5 424.6" class="edge"/>
-<g class="k0"><path d="M191.5 149.2 L350.5 241" class="lit"/></g>
-<g class="k1"><path d="M350.5 241 L509.5 332.8" class="lit"/></g>
-<g class="k2"><path d="M509.5 332.8 L668.5 241" class="lit"/></g>
-<g class="k3"><path d="M509.5 332.8 L668.5 424.6" class="lit"/><path d="M509.5 332.8 L350.5 424.6" class="lit"/></g>
-<g class="k4"><path d="M509.5 332.8 L350.5 241 L191.5 149.2" class="lit"/></g>
+<rect x=".75" y=".75" width="858.5" height="522.5" rx="16" fill="#1a1d24" stroke="#3a404b" stroke-width="1.5"/>
+<rect x="12" y="76" width="836" height="326" rx="10" fill="url(#dots)"/>
+<rect x="138" y="33" width="65" height="26" rx="5" fill="#ffd166"/>
+<text x="28" y="52" class="title" textLength="171" lengthAdjust="spacing" xml:space="preserve">What I've <tspan fill="#1c1f26">built</tspan></text>
+<path d="M430 236 L276.9 147.6" class="edge"/>
+<path d="M430 236 L583.1 147.6" class="edge"/>
+<path d="M430 236 L736.2 236" class="edge"/>
+<path d="M430 236 L583.1 324.4" class="edge"/>
+<path d="M430 236 L276.9 324.4" class="edge"/>
+<path d="M430 236 L123.8 236" class="edge"/>
+<g class="k0"><path d="M430 236 L583.1 147.6" class="lit"/></g>
+<g class="k1"><path d="M430 236 L736.2 236" class="lit"/></g>
+<g class="k2"><path d="M430 236 L583.1 324.4" class="lit"/></g>
+<g class="k3"><path d="M430 236 L276.9 324.4" class="lit"/></g>
+<g class="k4"><path d="M430 236 L123.8 236" class="lit"/></g>
+<g class="k5"><path d="M430 236 L276.9 147.6" class="lit"/></g>
 <g class="tile">
-<polygon points="116.7,149.2 191.5,192.4 191.5,204.4 116.7,161.2" fill="#a0a8b4" fill-opacity=".28" stroke="#a0a8b4" stroke-opacity=".5"/>
-<polygon points="191.5,192.4 266.3,149.2 266.3,161.2 191.5,204.4" fill="#a0a8b4" fill-opacity=".16" stroke="#a0a8b4" stroke-opacity=".5"/>
-<polygon points="191.5,106 266.3,149.2 191.5,192.4 116.7,149.2" fill="#1c2029"/>
-<polygon points="191.5,106 266.3,149.2 191.5,192.4 116.7,149.2" fill="#a0a8b4" fill-opacity=".14" stroke="#a0a8b4" stroke-width="1.4"/>
-<g transform="matrix(1.309 0.756 -1.309 0.756 191.497 149.2)"><g transform="translate(-12 -12)" fill="none" stroke="#a0a8b4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></g></g>
+<polygon points="204.8,147.6 276.9,189.2 276.9,201.2 204.8,159.6" fill="#a0a8b4" fill-opacity=".28" stroke="#a0a8b4" stroke-opacity=".5"/>
+<polygon points="276.9,189.2 348.9,147.6 348.9,159.6 276.9,201.2" fill="#a0a8b4" fill-opacity=".16" stroke="#a0a8b4" stroke-opacity=".5"/>
+<polygon points="276.9,106 348.9,147.6 276.9,189.2 204.8,147.6" fill="#1c2029"/>
+<polygon points="276.9,106 348.9,147.6 276.9,189.2 204.8,147.6" fill="#a0a8b4" fill-opacity=".14" stroke="#a0a8b4" stroke-width="1.4"/>
+<g transform="matrix(1.261 0.728 -1.261 0.728 276.887 147.6)"><g transform="translate(-12 -12)" fill="none" stroke="#a0a8b4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v14a2 2 0 0 1 2-2h8z"/></g></g>
 </g>
 <g class="tile">
-<polygon points="275.7,241 350.5,284.2 350.5,296.2 275.7,253" fill="#8b9cff" fill-opacity=".28" stroke="#8b9cff" stroke-opacity=".5"/>
-<polygon points="350.5,284.2 425.3,241 425.3,253 350.5,296.2" fill="#8b9cff" fill-opacity=".16" stroke="#8b9cff" stroke-opacity=".5"/>
-<polygon points="350.5,197.8 425.3,241 350.5,284.2 275.7,241" fill="#1c2029"/>
-<polygon points="350.5,197.8 425.3,241 350.5,284.2 275.7,241" fill="#8b9cff" fill-opacity=".14" stroke="#8b9cff" stroke-width="1.4"/>
-<g transform="matrix(1.309 0.756 -1.309 0.756 350.499 241)"><g transform="translate(-12 -12)" fill="none" stroke="#8b9cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></g></g>
+<polygon points="511.1,147.6 583.1,189.2 583.1,201.2 511.1,159.6" fill="#8b9cff" fill-opacity=".28" stroke="#8b9cff" stroke-opacity=".5"/>
+<polygon points="583.1,189.2 655.2,147.6 655.2,159.6 583.1,201.2" fill="#8b9cff" fill-opacity=".16" stroke="#8b9cff" stroke-opacity=".5"/>
+<polygon points="583.1,106 655.2,147.6 583.1,189.2 511.1,147.6" fill="#1c2029"/>
+<polygon points="583.1,106 655.2,147.6 583.1,189.2 511.1,147.6" fill="#8b9cff" fill-opacity=".14" stroke="#8b9cff" stroke-width="1.4"/>
+<g transform="matrix(1.261 0.728 -1.261 0.728 583.113 147.6)"><g transform="translate(-12 -12)" fill="none" stroke="#8b9cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></g></g>
 </g>
 <g class="tile">
-<polygon points="593.7,241 668.5,284.2 668.5,296.2 593.7,253" fill="#f5a35c" fill-opacity=".28" stroke="#f5a35c" stroke-opacity=".5"/>
-<polygon points="668.5,284.2 743.3,241 743.3,253 668.5,296.2" fill="#f5a35c" fill-opacity=".16" stroke="#f5a35c" stroke-opacity=".5"/>
-<polygon points="668.5,197.8 743.3,241 668.5,284.2 593.7,241" fill="#1c2029"/>
-<polygon points="668.5,197.8 743.3,241 668.5,284.2 593.7,241" fill="#f5a35c" fill-opacity=".14" stroke="#f5a35c" stroke-width="1.4"/>
-<g transform="matrix(1.309 0.756 -1.309 0.756 668.503 241)"><g transform="translate(-12 -12)" fill="none" stroke="#f5a35c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></g></g>
+<polygon points="357.9,236 430,277.6 430,289.6 357.9,248" fill="#ffd166" fill-opacity=".28" stroke="#ffd166" stroke-opacity=".5"/>
+<polygon points="430,277.6 502.1,236 502.1,248 430,289.6" fill="#ffd166" fill-opacity=".16" stroke="#ffd166" stroke-opacity=".5"/>
+<polygon points="430,194.4 502.1,236 430,277.6 357.9,236" fill="#1c2029"/>
+<polygon points="430,194.4 502.1,236 430,277.6 357.9,236" fill="#ffd166" fill-opacity=".14" stroke="#ffd166" stroke-width="1.4"/>
+<g transform="matrix(1.261 0.728 -1.261 0.728 430 236)"><g transform="translate(-12 -12)" fill="none" stroke="#ffd166" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></g></g>
 </g>
 <g class="tile">
-<polygon points="434.7,332.8 509.5,376 509.5,388 434.7,344.8" fill="#f07cb4" fill-opacity=".28" stroke="#f07cb4" stroke-opacity=".5"/>
-<polygon points="509.5,376 584.3,332.8 584.3,344.8 509.5,388" fill="#f07cb4" fill-opacity=".16" stroke="#f07cb4" stroke-opacity=".5"/>
-<polygon points="509.5,289.6 584.3,332.8 509.5,376 434.7,332.8" fill="#1c2029"/>
-<polygon points="509.5,289.6 584.3,332.8 509.5,376 434.7,332.8" fill="#f07cb4" fill-opacity=".14" stroke="#f07cb4" stroke-width="1.4"/>
-<g transform="matrix(1.309 0.756 -1.309 0.756 509.501 332.8)"><g transform="translate(-12 -12)" fill="none" stroke="#f07cb4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></g></g>
+<polygon points="664.2,236 736.2,277.6 736.2,289.6 664.2,248" fill="#f5a35c" fill-opacity=".28" stroke="#f5a35c" stroke-opacity=".5"/>
+<polygon points="736.2,277.6 808.3,236 808.3,248 736.2,289.6" fill="#f5a35c" fill-opacity=".16" stroke="#f5a35c" stroke-opacity=".5"/>
+<polygon points="736.2,194.4 808.3,236 736.2,277.6 664.2,236" fill="#1c2029"/>
+<polygon points="736.2,194.4 808.3,236 736.2,277.6 664.2,236" fill="#f5a35c" fill-opacity=".14" stroke="#f5a35c" stroke-width="1.4"/>
+<g transform="matrix(1.261 0.728 -1.261 0.728 736.227 236)"><g transform="translate(-12 -12)" fill="none" stroke="#f5a35c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 9l5 3-5 3z"/></g></g>
 </g>
 <g class="tile">
-<polygon points="593.7,424.6 668.5,467.8 668.5,479.8 593.7,436.6" fill="#63c987" fill-opacity=".28" stroke="#63c987" stroke-opacity=".5"/>
-<polygon points="668.5,467.8 743.3,424.6 743.3,436.6 668.5,479.8" fill="#63c987" fill-opacity=".16" stroke="#63c987" stroke-opacity=".5"/>
-<polygon points="668.5,381.4 743.3,424.6 668.5,467.8 593.7,424.6" fill="#1c2029"/>
-<polygon points="668.5,381.4 743.3,424.6 668.5,467.8 593.7,424.6" fill="#63c987" fill-opacity=".14" stroke="#63c987" stroke-width="1.4"/>
-<g transform="matrix(1.309 0.756 -1.309 0.756 668.503 424.6)"><g transform="translate(-12 -12)" fill="none" stroke="#63c987" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/><path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></g></g>
+<polygon points="51.7,236 123.8,277.6 123.8,289.6 51.7,248" fill="#f87171" fill-opacity=".28" stroke="#f87171" stroke-opacity=".5"/>
+<polygon points="123.8,277.6 195.8,236 195.8,248 123.8,289.6" fill="#f87171" fill-opacity=".16" stroke="#f87171" stroke-opacity=".5"/>
+<polygon points="123.8,194.4 195.8,236 123.8,277.6 51.7,236" fill="#1c2029"/>
+<polygon points="123.8,194.4 195.8,236 123.8,277.6 51.7,236" fill="#f87171" fill-opacity=".14" stroke="#f87171" stroke-width="1.4"/>
+<g transform="matrix(1.261 0.728 -1.261 0.728 123.773 236)"><g transform="translate(-12 -12)" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3.5"/></g></g>
 </g>
 <g class="tile">
-<polygon points="275.7,424.6 350.5,467.8 350.5,479.8 275.7,436.6" fill="#dcc95c" fill-opacity=".28" stroke="#dcc95c" stroke-opacity=".5"/>
-<polygon points="350.5,467.8 425.3,424.6 425.3,436.6 350.5,479.8" fill="#dcc95c" fill-opacity=".16" stroke="#dcc95c" stroke-opacity=".5"/>
-<polygon points="350.5,381.4 425.3,424.6 350.5,467.8 275.7,424.6" fill="#1c2029"/>
-<polygon points="350.5,381.4 425.3,424.6 350.5,467.8 275.7,424.6" fill="#dcc95c" fill-opacity=".14" stroke="#dcc95c" stroke-width="1.4"/>
-<g transform="matrix(1.309 0.756 -1.309 0.756 350.499 424.6)"><g transform="translate(-12 -12)" fill="none" stroke="#dcc95c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20"/></g></g>
+<polygon points="511.1,324.4 583.1,366 583.1,378 511.1,336.4" fill="#c4a3ff" fill-opacity=".28" stroke="#c4a3ff" stroke-opacity=".5"/>
+<polygon points="583.1,366 655.2,324.4 655.2,336.4 583.1,378" fill="#c4a3ff" fill-opacity=".16" stroke="#c4a3ff" stroke-opacity=".5"/>
+<polygon points="583.1,282.8 655.2,324.4 583.1,366 511.1,324.4" fill="#1c2029"/>
+<polygon points="583.1,282.8 655.2,324.4 583.1,366 511.1,324.4" fill="#c4a3ff" fill-opacity=".14" stroke="#c4a3ff" stroke-width="1.4"/>
+<g transform="matrix(1.261 0.728 -1.261 0.728 583.113 324.4)"><g transform="translate(-12 -12)" fill="none" stroke="#c4a3ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></g></g>
 </g>
-<g class="k0"><polygon points="191.5,103 271.3,149.2 191.5,195.4 111.7,149.2" class="glow"/><polygon points="350.5,194.8 430.3,241 350.5,287.2 270.7,241" class="glow"/><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="18s" repeatCount="indefinite" path="M191.5 149.2 L350.5 241" keyPoints="0;0;1;1" keyTimes="0;0.000;0.150;1" calcMode="linear"/></g></g>
-<g class="k1"><polygon points="350.5,194.8 430.3,241 350.5,287.2 270.7,241" class="glow"/><polygon points="509.5,286.6 589.3,332.8 509.5,379 429.7,332.8" class="glow"/><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="18s" repeatCount="indefinite" path="M350.5 241 L509.5 332.8" keyPoints="0;0;1;1" keyTimes="0;0.200;0.350;1" calcMode="linear"/></g></g>
-<g class="k2"><polygon points="509.5,286.6 589.3,332.8 509.5,379 429.7,332.8" class="glow"/><polygon points="668.5,194.8 748.3,241 668.5,287.2 588.7,241" class="glow"/><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="18s" repeatCount="indefinite" path="M509.5 332.8 L668.5 241" keyPoints="0;0;1;1" keyTimes="0;0.400;0.550;1" calcMode="linear"/></g></g>
-<g class="k3"><polygon points="509.5,286.6 589.3,332.8 509.5,379 429.7,332.8" class="glow"/><polygon points="668.5,378.4 748.3,424.6 668.5,470.8 588.7,424.6" class="glow"/><polygon points="350.5,378.4 430.3,424.6 350.5,470.8 270.7,424.6" class="glow"/><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="18s" repeatCount="indefinite" path="M509.5 332.8 L668.5 424.6" keyPoints="0;0;1;1" keyTimes="0;0.600;0.750;1" calcMode="linear"/></g><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="18s" repeatCount="indefinite" path="M509.5 332.8 L350.5 424.6" keyPoints="0;0;1;1" keyTimes="0;0.600;0.750;1" calcMode="linear"/></g></g>
-<g class="k4"><polygon points="509.5,286.6 589.3,332.8 509.5,379 429.7,332.8" class="glow"/><polygon points="350.5,194.8 430.3,241 350.5,287.2 270.7,241" class="glow"/><polygon points="191.5,103 271.3,149.2 191.5,195.4 111.7,149.2" class="glow"/><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="18s" repeatCount="indefinite" path="M509.5 332.8 L350.5 241 L191.5 149.2" keyPoints="0;0;1;1" keyTimes="0;0.800;0.950;1" calcMode="linear"/></g></g>
-<g class="label"><rect x="144.5" y="76" width="94" height="22" rx="11"/><text x="191.5" y="91" text-anchor="middle">Client app</text></g>
-<g class="label"><rect x="299.8" y="167.8" width="101.4" height="22" rx="11"/><text x="350.5" y="182.8" text-anchor="middle">Node.js API</text></g>
-<g class="label"><rect x="614.1" y="167.8" width="108.8" height="22" rx="11"/><text x="668.5" y="182.8" text-anchor="middle">Vector store</text></g>
-<g class="label"><rect x="466.2" y="259.6" width="86.6" height="22" rx="11"/><text x="509.5" y="274.6" text-anchor="middle">LLM agent</text></g>
-<g class="label"><rect x="632.6" y="351.4" width="71.8" height="22" rx="11"/><text x="668.5" y="366.4" text-anchor="middle">MongoDB</text></g>
-<g class="label"><rect x="292.4" y="351.4" width="116.2" height="22" rx="11"/><text x="350.5" y="366.4" text-anchor="middle">External APIs</text></g>
-<rect x="24" y="517.8" width="812" height="84" rx="12" class="capbox"/>
-<circle cx="46" cy="569.8" r="3.5" class="dot"/><circle cx="60" cy="569.8" r="3.5" class="dot"/><circle cx="74" cy="569.8" r="3.5" class="dot"/><circle cx="88" cy="569.8" r="3.5" class="dot"/><circle cx="102" cy="569.8" r="3.5" class="dot"/>
+<g class="tile">
+<polygon points="204.8,324.4 276.9,366 276.9,378 204.8,336.4" fill="#63c987" fill-opacity=".28" stroke="#63c987" stroke-opacity=".5"/>
+<polygon points="276.9,366 348.9,324.4 348.9,336.4 276.9,378" fill="#63c987" fill-opacity=".16" stroke="#63c987" stroke-opacity=".5"/>
+<polygon points="276.9,282.8 348.9,324.4 276.9,366 204.8,324.4" fill="#1c2029"/>
+<polygon points="276.9,282.8 348.9,324.4 276.9,366 204.8,324.4" fill="#63c987" fill-opacity=".14" stroke="#63c987" stroke-width="1.4"/>
+<g transform="matrix(1.261 0.728 -1.261 0.728 276.887 324.4)"><g transform="translate(-12 -12)" fill="none" stroke="#63c987" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="8" width="8" height="8" rx="1.5"/><rect x="15" y="8" width="8" height="8" rx="1.5"/><path d="M9 12h6"/></g></g>
+</g>
+<g class="k0"><polygon points="430,191.4 507.1,236 430,280.6 352.9,236" class="glow"/><polygon points="583.1,103 660.2,147.6 583.1,192.2 506.1,147.6" class="glow"/><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="25.2s" repeatCount="indefinite" path="M430 236 L583.1 147.6" keyPoints="0;0;1;1" keyTimes="0;0.000;0.125;1" calcMode="linear"/></g></g>
+<g class="k1"><polygon points="430,191.4 507.1,236 430,280.6 352.9,236" class="glow"/><polygon points="736.2,191.4 813.3,236 736.2,280.6 659.2,236" class="glow"/><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="25.2s" repeatCount="indefinite" path="M430 236 L736.2 236" keyPoints="0;0;1;1" keyTimes="0;0.167;0.292;1" calcMode="linear"/></g></g>
+<g class="k2"><polygon points="430,191.4 507.1,236 430,280.6 352.9,236" class="glow"/><polygon points="583.1,279.8 660.2,324.4 583.1,369 506.1,324.4" class="glow"/><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="25.2s" repeatCount="indefinite" path="M430 236 L583.1 324.4" keyPoints="0;0;1;1" keyTimes="0;0.333;0.458;1" calcMode="linear"/></g></g>
+<g class="k3"><polygon points="430,191.4 507.1,236 430,280.6 352.9,236" class="glow"/><polygon points="276.9,279.8 353.9,324.4 276.9,369 199.8,324.4" class="glow"/><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="25.2s" repeatCount="indefinite" path="M430 236 L276.9 324.4" keyPoints="0;0;1;1" keyTimes="0;0.500;0.625;1" calcMode="linear"/></g></g>
+<g class="k4"><polygon points="430,191.4 507.1,236 430,280.6 352.9,236" class="glow"/><polygon points="123.8,191.4 200.8,236 123.8,280.6 46.7,236" class="glow"/><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="25.2s" repeatCount="indefinite" path="M430 236 L123.8 236" keyPoints="0;0;1;1" keyTimes="0;0.667;0.792;1" calcMode="linear"/></g></g>
+<g class="k5"><polygon points="430,191.4 507.1,236 430,280.6 352.9,236" class="glow"/><polygon points="276.9,103 353.9,147.6 276.9,192.2 199.8,147.6" class="glow"/><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="25.2s" repeatCount="indefinite" path="M430 236 L276.9 147.6" keyPoints="0;0;1;1" keyTimes="0;0.833;0.958;1" calcMode="linear"/></g></g>
+<g class="label"><rect x="211.4" y="76" width="131" height="22" rx="11"/><text x="276.9" y="91" text-anchor="middle">IELTS mock test</text></g>
+<g class="label"><rect x="547.2" y="76" width="71.8" height="22" rx="11"/><text x="583.1" y="91" text-anchor="middle">Prophit</text></g>
+<g class="label"><rect x="401.5" y="297.6" width="57" height="22" rx="11"/><text x="430" y="312.6" text-anchor="middle">Sifat</text></g>
+<g class="label"><rect x="655.9" y="164.4" width="160.6" height="22" rx="11"/><text x="736.2" y="179.4" text-anchor="middle">E-learning platform</text></g>
+<g class="label"><rect x="62" y="164.4" width="123.6" height="22" rx="11"/><text x="123.8" y="179.4" text-anchor="middle">YOLO detection</text></g>
+<g class="label"><rect x="532.4" y="252.8" width="101.4" height="22" rx="11"/><text x="583.1" y="267.8" text-anchor="middle">Bengali RAG</text></g>
+<g class="label"><rect x="218.8" y="252.8" width="116.2" height="22" rx="11"/><text x="276.9" y="267.8" text-anchor="middle">Land registry</text></g>
+<rect x="24" y="416" width="812" height="84" rx="12" class="capbox"/>
+<circle cx="46" cy="468" r="3.5" class="dot"/><circle cx="60" cy="468" r="3.5" class="dot"/><circle cx="74" cy="468" r="3.5" class="dot"/><circle cx="88" cy="468" r="3.5" class="dot"/><circle cx="102" cy="468" r="3.5" class="dot"/><circle cx="116" cy="468" r="3.5" class="dot"/>
 <g class="k0">
-<text x="44" y="553.8" class="step">Step 1 of 5</text>
-<circle cx="46" cy="569.8" r="3.5" class="dot-on"/>
-<text x="196" y="564.8" class="cap">A user asks a question. The Node.js API checks auth and rate limits first.</text>
+<text x="44" y="452" class="step">Step 1 of 6</text>
+<circle cx="46" cy="468" r="3.5" class="dot-on"/>
+<text x="196" y="452.5" class="cap">Prophit streams Polymarket odds over WebSockets, flags probability moves of 10%+, and</text><text x="196" y="473.5" class="cap">sends email and SMS alerts.</text>
 </g>
 <g class="k1">
-<text x="44" y="553.8" class="step">Step 2 of 5</text>
-<circle cx="60" cy="569.8" r="3.5" class="dot-on"/>
-<text x="196" y="564.8" class="cap">The API passes the question to the LLM agent, with the tools it is allowed to call.</text>
+<text x="44" y="452" class="step">Step 2 of 6</text>
+<circle cx="60" cy="468" r="3.5" class="dot-on"/>
+<text x="196" y="452.5" class="cap">An e-learning platform with subscription billing (bKash, Nagad, bank transfer), progress</text><text x="196" y="473.5" class="cap">tracking over 226+ video lessons and single-device sessions.</text>
 </g>
 <g class="k2">
-<text x="44" y="553.8" class="step">Step 3 of 5</text>
-<circle cx="74" cy="569.8" r="3.5" class="dot-on"/>
-<text x="196" y="564.8" class="cap">The agent runs a vector search and pulls the most relevant chunks of knowledge (RAG).</text>
+<text x="44" y="452" class="step">Step 3 of 6</text>
+<circle cx="74" cy="468" r="3.5" class="dot-on"/>
+<text x="196" y="452.5" class="cap">A Bengali–English RAG system that answers questions over PDFs, with OCR fallback,</text><text x="196" y="473.5" class="cap">ChromaDB vector search and chat memory.</text>
 </g>
 <g class="k3">
-<text x="44" y="553.8" class="step">Step 4 of 5</text>
-<circle cx="88" cy="569.8" r="3.5" class="dot-on"/>
-<text x="196" y="564.8" class="cap">When it needs live data, it calls tools: a MongoDB query or an external API.</text>
+<text x="44" y="452" class="step">Step 4 of 6</text>
+<circle cx="88" cy="468" r="3.5" class="dot-on"/>
+<text x="196" y="452.5" class="cap">A land registry on Ethereum where Solidity contracts keep records tamper-proof. My B.Sc.</text><text x="196" y="473.5" class="cap">thesis, published in Land Use Policy (2024).</text>
 </g>
 <g class="k4">
-<text x="44" y="553.8" class="step">Step 5 of 5</text>
-<circle cx="102" cy="569.8" r="3.5" class="dot-on"/>
-<text x="196" y="564.8" class="cap">The grounded answer streams back to the user, together with its sources.</text>
+<text x="44" y="452" class="step">Step 5 of 6</text>
+<circle cx="102" cy="468" r="3.5" class="dot-on"/>
+<text x="196" y="452.5" class="cap">Kidney stone detection with a YOLO model trained on medical images. Hyperparameter</text><text x="196" y="473.5" class="cap">tuning raised precision by 15%.</text>
 </g>
-<rect x="24" y="598.8" width="812" height="3" class="progress"/>
+<g class="k5">
+<text x="44" y="452" class="step">Step 6 of 6</text>
+<circle cx="116" cy="468" r="3.5" class="dot-on"/>
+<text x="196" y="452.5" class="cap">An IELTS Reading mock test in React and TypeScript: a 60-minute timer, 40 questions and</text><text x="196" y="473.5" class="cap">automatic band scoring.</text>
+</g>
+<rect x="24" y="497" width="812" height="3" class="progress"/>
 </svg>

@@ -1,42 +1,47 @@
-// Builds assets/flow.svg: an isometric, auto-playing walkthrough of how an LLM feature answers a question.
+// Builds assets/flow.svg: an isometric, auto-playing map of things Sifat has built.
+// He sits at the hub; each step sends a packet out to one piece of his work, with a caption from his CV.
 // GitHub strips scripts from READMEs, so the steps loop with CSS and SMIL instead of buttons.
 // Edit NODES / STEPS below, then run:  node scripts/build-flow.mjs
 import { MONO, SANS, PALETTE, len, esc, REDUCED_MOTION, writeAsset } from "./svg-kit.mjs";
 
-const TITLE = ["Every answer is ", "grounded", " in real data"]; // the middle part is highlighted
+const TITLE = ["What I've ", "built", ""]; // the middle part is highlighted
+const ABOUT = "Map of work built by Sifat Ullah Sharkar: Prophit, an e-learning platform, a Bengali–English RAG system, a blockchain land registry, YOLO kidney stone detection and an IELTS Reading mock test";
 
-// gx/gy are positions on the isometric floor grid.
+// gx/gy are positions on the isometric floor grid. "me" is the hub; the rest go clockwise around it.
 const NODES = {
-  client: { gx: 0, gy: 0, label: "Client app", icon: "monitor", tone: "#a0a8b4" },
-  api: { gx: 3.4, gy: 0, label: "Node.js API", icon: "server", tone: "#8b9cff" },
-  agent: { gx: 6.8, gy: 0, label: "LLM agent", icon: "sparkles", tone: "#f07cb4" },
-  vector: { gx: 6.8, gy: -3.4, label: "Vector store", icon: "search", tone: "#f5a35c" },
-  mongo: { gx: 10.2, gy: 0, label: "MongoDB", icon: "database", tone: "#63c987" },
-  tools: { gx: 6.8, gy: 3.4, label: "External APIs", icon: "globe", tone: "#dcc95c" },
+  me: { gx: 0, gy: 0, label: "Sifat", icon: "user", tone: "#ffd166", labelBelow: true },
+  ielts: { gx: -3.4, gy: 0, label: "IELTS mock test", icon: "book", tone: "#a0a8b4" },
+  prophit: { gx: 0, gy: -3.4, label: "Prophit", icon: "trend", tone: "#8b9cff" },
+  elearn: { gx: 3.4, gy: -3.4, label: "E-learning platform", icon: "video", tone: "#f5a35c" },
+  rag: { gx: 3.4, gy: 0, label: "Bengali RAG", icon: "search", tone: "#c4a3ff" },
+  land: { gx: 0, gy: 3.4, label: "Land registry", icon: "blocks", tone: "#63c987" },
+  yolo: { gx: -3.4, gy: 3.4, label: "YOLO detection", icon: "scan", tone: "#f87171" },
 };
-const EDGES = [["client", "api"], ["api", "agent"], ["agent", "vector"], ["agent", "mongo"], ["agent", "tools"]];
+const EDGES = ["ielts", "prophit", "elearn", "rag", "land", "yolo"].map((id) => ["me", id]);
 
 // Each step lights up its routes (a packet travels each one) and shows a caption.
 const STEPS = [
-  { routes: [["client", "api"]], text: "A user asks a question. The Node.js API checks auth and rate limits first." },
-  { routes: [["api", "agent"]], text: "The API passes the question to the LLM agent, with the tools it is allowed to call." },
-  { routes: [["agent", "vector"]], text: "The agent runs a vector search and pulls the most relevant chunks of knowledge (RAG)." },
-  { routes: [["agent", "mongo"], ["agent", "tools"]], text: "When it needs live data, it calls tools: a MongoDB query or an external API." },
-  { routes: [["agent", "api", "client"]], text: "The grounded answer streams back to the user, together with its sources." },
+  { routes: [["me", "prophit"]], text: "Prophit streams Polymarket odds over WebSockets, flags probability moves of 10%+, and sends email and SMS alerts." },
+  { routes: [["me", "elearn"]], text: "An e-learning platform with subscription billing (bKash, Nagad, bank transfer), progress tracking over 226+ video lessons and single-device sessions." },
+  { routes: [["me", "rag"]], text: "A Bengali–English RAG system that answers questions over PDFs, with OCR fallback, ChromaDB vector search and chat memory." },
+  { routes: [["me", "land"]], text: "A land registry on Ethereum where Solidity contracts keep records tamper-proof. My B.Sc. thesis, published in Land Use Policy (2024)." },
+  { routes: [["me", "yolo"]], text: "Kidney stone detection with a YOLO model trained on medical images. Hyperparameter tuning raised precision by 15%." },
+  { routes: [["me", "ielts"]], text: "An IELTS Reading mock test in React and TypeScript: a 60-minute timer, 40 questions and automatic band scoring." },
 ];
 
 const ICONS = {
-  monitor: '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',
-  server: '<rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/>',
-  sparkles: '<path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/>',
+  user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>',
+  book: '<path d="M2 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v14a2 2 0 0 1 2-2h8z"/>',
+  trend: '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+  video: '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 9l5 3-5 3z"/>',
   search: '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/>',
-  database: '<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/><path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/>',
-  globe: '<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20"/>',
+  blocks: '<rect x="1" y="8" width="8" height="8" rx="1.5"/><rect x="15" y="8" width="8" height="8" rx="1.5"/><path d="M9 12h6"/>',
+  scan: '<path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3.5"/>',
 };
 
-const W = 860, UNIT = 54, TILE = 1.6, DEPTH = 12, STEP_DUR = 3.6;
+const W = 860, UNIT = 52, TILE = 1.6, DEPTH = 12, STEP_DUR = 4.2;
 const COS = Math.cos(Math.PI / 6), SIN = 0.5;
-const CYCLE = STEPS.length * STEP_DUR;
+const CYCLE = +(STEPS.length * STEP_DUR).toFixed(2);
 const f = (n) => +n.toFixed(1);
 
 // Isometric projection of a floor point (before centring).
@@ -81,7 +86,7 @@ function tile(id) {
 
 function label(id) {
   const [cx, cy] = at(id);
-  const text = NODES[id].label, w = len(text) * 7.4 + 20, y = cy - halfH - 30;
+  const text = NODES[id].label, w = len(text) * 7.4 + 20, y = NODES[id].labelBelow ? cy + halfH + DEPTH + 8 : cy - halfH - 30;
   return `<g class="label"><rect x="${f(cx - w / 2)}" y="${f(y)}" width="${f(w)}" height="22" rx="11"/><text x="${f(cx)}" y="${f(y + 15)}" text-anchor="middle">${esc(text)}</text></g>`;
 }
 
@@ -142,7 +147,7 @@ const order = Object.keys(NODES).sort((p, q) => (NODES[p].gx + NODES[p].gy) - (N
 const desc = STEPS.map((s, i) => `Step ${i + 1}: ${s.text}`).join(" ");
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${f(H)}" viewBox="0 0 ${W} ${f(H)}" role="img" aria-labelledby="t d">
-<title id="t">How an LLM feature answers a question: client, Node.js API, LLM agent, vector store, MongoDB and external APIs</title>
+<title id="t">${esc(ABOUT)}</title>
 <desc id="d">${esc(desc)}</desc>
 <style>
 text{font-family:${MONO}}

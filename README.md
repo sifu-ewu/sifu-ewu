@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/flow.svg" width="100%" alt="Isometric diagram of how an LLM feature answers a question: the client app calls a Node.js API, which hands the question to an LLM agent; the agent searches a vector store (RAG), calls tools such as MongoDB and external APIs, and streams a grounded answer back with sources">
+  <img src="assets/flow.svg" width="100%" alt="Isometric map of what Sifat Ullah Sharkar has built: Prophit (real-time Polymarket alerts), an e-learning platform with bKash and Nagad billing, a Bengali–English RAG system, a blockchain land registry published in Land Use Policy, YOLO kidney stone detection and an IELTS Reading mock test">
 </p>
 
 <table align="center">
