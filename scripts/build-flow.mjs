@@ -2,7 +2,7 @@
 // He sits at the hub; each step sends a packet out to one piece of his work, with a caption from his CV.
 // GitHub strips scripts from READMEs, so the steps loop with CSS and SMIL instead of buttons.
 // Edit NODES / STEPS below, then run:  node scripts/build-flow.mjs
-import { MONO, SANS, PALETTE, len, esc, REDUCED_MOTION, writeAsset } from "./svg-kit.mjs";
+import { MONO, SANS, PALETTE, len, esc, wrap, REDUCED_MOTION, writeAsset } from "./svg-kit.mjs";
 
 const TITLE = ["What I've ", "built", ""]; // the middle part is highlighted
 const ABOUT = "Map of work built by Sifat Ullah Sharkar: Prophit, an e-learning platform, a Bengali–English RAG system, a blockchain land registry, YOLO kidney stone detection and an IELTS Reading mock test";
@@ -107,21 +107,10 @@ function stepLayer(step, i) {
   return `<g class="k${i}">${glow.join("")}${routes.join("")}</g>`;
 }
 
-// Wrap a caption into lines that fit the caption box.
-function wrap(text, max = 88) {
-  const lines = [""];
-  for (const word of text.split(" ")) {
-    const cur = lines[lines.length - 1];
-    if (len(cur) + len(word) + 1 > max && cur) lines.push(word);
-    else lines[lines.length - 1] = cur ? `${cur} ${word}` : word;
-  }
-  return lines;
-}
-
 function captions() {
   const dots = STEPS.map((_, j) => `<circle cx="${46 + j * 14}" cy="${CAP_Y + 52}" r="3.5" class="dot"/>`).join("");
   const perStep = STEPS.map((s, i) => {
-    const lines = wrap(s.text);
+    const lines = wrap(s.text, 88);
     const top = CAP_Y + CAP_H / 2 - ((lines.length - 1) * 21) / 2 + 5;
     return `<g class="k${i}">
 <text x="44" y="${CAP_Y + 36}" class="step">Step ${i + 1} of ${STEPS.length}</text>

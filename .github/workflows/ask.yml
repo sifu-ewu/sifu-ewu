@@ -1,0 +1,48 @@
+# Answers questions opened through the "Ask Sifat anything" issue form (see bot/ask.mjs).
+name: Ask-me-anything bot
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+# One answer at a time, so README commits never race each other.
+concurrency:
+  group: ask-bot
+  cancel-in-progress: false
+
+jobs:
+  answer:
+    if: contains(github.event.issue.labels.*.name, 'ask')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      - name: Answer the question
+        run: node bot/ask.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish the answer to the README
+        env:
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          git add bot/answers.json assets/ask.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Answer question #${ISSUE}"
+          for attempt in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1

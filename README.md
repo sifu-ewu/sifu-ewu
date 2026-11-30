@@ -12,6 +12,12 @@
   <img src="assets/flow.svg" width="100%" alt="Isometric map of what Sifat Ullah Sharkar has built: Prophit (real-time Polymarket alerts), an e-learning platform with bKash and Nagad billing, a Bengali–English RAG system, a blockchain land registry published in Land Use Policy, YOLO kidney stone detection and an IELTS Reading mock test">
 </p>
 
+<p align="center">
+  <a href="https://github.com/sifu-ewu/sifu-ewu/issues/new?template=ask.yml"><img src="assets/ask.svg" width="100%" alt="Latest questions answered by my Ask-me-anything bot, which uses retrieval over my CV and project notes plus Claude. Click to ask your own question."></a>
+  <br>
+  <a href="https://github.com/sifu-ewu/sifu-ewu/issues/new?template=ask.yml"><img src="https://img.shields.io/badge/Ask_me_anything-answered_by_my_RAG_bot-238636?style=for-the-badge&logo=github&logoColor=white" alt="Ask me anything: a RAG bot answers from my CV"></a>
+</p>
+
 <table align="center">
   <tr>
     <td><b>Languages</b></td>

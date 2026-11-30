@@ -4,7 +4,7 @@
 <style>
 text{font:15px 'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,'DejaVu Sans Mono',monospace}
 .bg{fill:#0d1117}.bar{fill:#161b22}.border{fill:#30363d}.text{fill:#e6edf3}.bold{fill:#ffffff}.muted{fill:#8b949e}.accent{fill:#ffa657}.highlight{fill:#ffd166}.user{fill:#7ee787}.host{fill:#79c0ff}.path{fill:#d2a8ff}.hash{fill:#e3b341}.type{fill:#ff7b72}.cursor{fill:#7ee787}
-.bold{font-weight:700}.cur{fill:#7ee787}.title{font:600 13px 'Segoe UI',-apple-system,Ubuntu,sans-serif;fill:#8b949e}
+.bold{font-weight:700}.cur{fill:#7ee787}.title{font:600 13px 'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,'Helvetica Neue',sans-serif;fill:#8b949e}
 .l{opacity:0}
 .l0{animation:show .01s 0.40s forwards}
 .type0{animation:type0 1.92s steps(32) 0.65s forwards}

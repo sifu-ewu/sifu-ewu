@@ -1,0 +1,9 @@
+{
+  "issue": {
+    "number": 1,
+    "title": "Question",
+    "body": "### Your question\n\nHas Sifat worked with MongoDB and LLMs in production?",
+    "labels": [{ "name": "ask" }],
+    "user": { "login": "example-visitor", "type": "User" }
+  }
+}

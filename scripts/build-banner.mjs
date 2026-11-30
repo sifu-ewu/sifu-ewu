@@ -1,6 +1,6 @@
 // Builds assets/terminal.svg, the animated terminal banner at the top of the README.
 // Edit LINES below, then run:  node scripts/build-banner.mjs
-import { MONO, PALETTE as COLOURS, len, esc, sec, REDUCED_MOTION, writeAsset } from "./svg-kit.mjs";
+import { PALETTE, TERM, PROMPT, REDUCED_MOTION, len, sec, segLen, termLine, terminalSvg, writeAsset } from "./svg-kit.mjs";
 
 // A line is either a command typed at the prompt ({ cmd }) or output ({ out: [[text, colour], ...] }).
 // This is the only place the career history appears on the profile, so keep it free of anything shown elsewhere.
@@ -12,13 +12,9 @@ const LINES = [
   { cmd: "", idle: true },
 ];
 
-const PROMPT = [["sifat", "user"], ["@", "muted"], ["dev", "host"], [":", "muted"], ["~", "path"], ["$ ", "muted"]];
-
-const W = 860, BAR = 38, PAD_X = 28, PAD_TOP = 26, PAD_BOTTOM = 20, LINE_H = 26, FONT = 15, CHAR_W = 9;
+const { BAR, PAD_X, LINE_H, FONT, CHAR_W } = TERM;
+const W = 860, PAD_TOP = 26, PAD_BOTTOM = 20;
 const H = BAR + PAD_TOP + LINES.length * LINE_H + PAD_BOTTOM;
-
-const segLen = (segs) => segs.reduce((n, [t]) => n + len(t), 0);
-const tspans = (segs) => segs.map(([t, c]) => `<tspan class="${c}">${esc(t)}</tspan>`).join("");
 
 const promptW = segLen(PROMPT) * CHAR_W;
 const css = [];
@@ -27,9 +23,7 @@ let t = 0.4;
 
 LINES.forEach((line, i) => {
   const y = BAR + PAD_TOP + i * LINE_H + LINE_H * 0.65;
-  const segs = line.out ?? [...PROMPT, [line.cmd, "text"]];
-  const textW = segLen(segs) * CHAR_W;
-  const parts = [`<text x="${PAD_X}" y="${y}" textLength="${textW}" lengthAdjust="spacing" xml:space="preserve">${tspans(segs)}</text>`];
+  const parts = [termLine(PAD_X, y, line.out ?? [...PROMPT, [line.cmd, "text"]])];
   css.push(`.l${i}{animation:show .01s ${sec(t)} forwards}`);
 
   if (line.cmd !== undefined) {
@@ -40,7 +34,7 @@ LINES.forEach((line, i) => {
     } else {
       const dur = Math.max(0.35, n * 0.06);
       // A background-coloured cover slides right in steps to reveal the command, with the cursor on its left edge.
-      parts.push(`<g class="type${i}"><rect x="${x}" y="${cy - 2}" width="${cmdW + CHAR_W}" height="${LINE_H}" fill="${COLOURS.bg}"/><rect class="cur c${i}" x="${x}" y="${cy}" width="${CHAR_W}" height="${FONT + 3}"/></g>`);
+      parts.push(`<g class="type${i}"><rect x="${x}" y="${cy - 2}" width="${cmdW + CHAR_W}" height="${LINE_H}" fill="${PALETTE.bg}"/><rect class="cur c${i}" x="${x}" y="${cy}" width="${CHAR_W}" height="${FONT + 3}"/></g>`);
       css.push(`.type${i}{animation:type${i} ${sec(dur)} steps(${n}) ${sec(t + 0.25)} forwards}`);
       css.push(`@keyframes type${i}{to{transform:translateX(${cmdW}px)}}`);
       t += 0.25 + dur + 0.35;
@@ -53,30 +47,15 @@ LINES.forEach((line, i) => {
   body.push(`<g class="l l${i}">${parts.join("")}</g>`);
 });
 
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc">
-<title id="title">Sifat Ullah Sharkar · Backend Software Engineer</title>
-<desc id="desc">Animated terminal showing Sifat Ullah Sharkar's career as a git log: Created by Cocoon (RAG, tool calling, MongoDB queries 30% faster), IELTS Bangladesh (LLM essay scoring, 99.9% uptime), East West University (Operating Systems lab TA).</desc>
-<style>
-text{font:${FONT}px ${MONO}}
-${Object.entries(COLOURS).map(([k, v]) => `.${k}{fill:${v}}`).join("")}
-.bold{font-weight:700}.cur{fill:${COLOURS.cursor}}.title{font:600 13px 'Segoe UI',-apple-system,Ubuntu,sans-serif;fill:${COLOURS.muted}}
-.l{opacity:0}
+writeAsset("terminal.svg", terminalSvg({
+  width: W,
+  height: H,
+  title: "Sifat Ullah Sharkar · Backend Software Engineer",
+  desc: "Animated terminal showing Sifat Ullah Sharkar's career as a git log: Created by Cocoon (RAG, tool calling, MongoDB queries 30% faster), IELTS Bangladesh (LLM essay scoring, 99.9% uptime), East West University (Operating Systems lab TA).",
+  css: `.l{opacity:0}
 ${css.join("\n")}
 @keyframes show{to{opacity:1}}@keyframes hide{to{opacity:0}}@keyframes blink{50%{opacity:0}}
-${REDUCED_MOTION}@media (prefers-reduced-motion:reduce){.l{opacity:1}g[class^=type]{display:none}}
-</style>
-<defs><clipPath id="win"><rect width="${W}" height="${H}" rx="12"/></clipPath></defs>
-<g clip-path="url(#win)">
-<rect width="${W}" height="${H}" class="bg"/>
-<rect width="${W}" height="${BAR}" class="bar"/>
-<line x1="0" y1="${BAR}" x2="${W}" y2="${BAR}" stroke="${COLOURS.border}"/>
-<circle cx="22" cy="19" r="6" fill="#ff5f57"/><circle cx="42" cy="19" r="6" fill="#febc2e"/><circle cx="62" cy="19" r="6" fill="#28c840"/>
-<text class="title" x="${W / 2}" y="24" text-anchor="middle">sifat@dev: ~</text>
-${body.join("\n")}
-</g>
-<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="12" fill="none" stroke="${COLOURS.border}"/>
-</svg>
-`;
-
-writeAsset("terminal.svg", svg);
+${REDUCED_MOTION}@media (prefers-reduced-motion:reduce){.l{opacity:1}g[class^=type]{display:none}}`,
+  body: body.join("\n"),
+}));
 console.log(`wrote assets/terminal.svg (${W}x${H}, animation ${t.toFixed(1)}s)`);
