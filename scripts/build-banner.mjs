@@ -1,6 +1,6 @@
 // Builds assets/terminal.svg, the animated terminal banner at the top of the README.
 // Edit LINES below, then run:  node scripts/build-banner.mjs
-import { writeFileSync, mkdirSync } from "node:fs";
+import { MONO, PALETTE as COLOURS, len, esc, sec, REDUCED_MOTION, writeAsset } from "./svg-kit.mjs";
 
 // A line is either a command typed at the prompt ({ cmd }) or output ({ out: [[text, colour], ...] }).
 // This is the only place the career history appears on the profile, so keep it free of anything shown elsewhere.
@@ -14,20 +14,11 @@ const LINES = [
 
 const PROMPT = [["sifat", "user"], ["@", "muted"], ["dev", "host"], [":", "muted"], ["~", "path"], ["$ ", "muted"]];
 
-const COLOURS = {
-  bg: "#0d1117", bar: "#161b22", border: "#30363d",
-  text: "#e6edf3", bold: "#ffffff", muted: "#8b949e", accent: "#ffa657",
-  user: "#7ee787", host: "#79c0ff", path: "#d2a8ff", hash: "#e3b341", type: "#ff7b72", cursor: "#7ee787",
-};
-
 const W = 860, BAR = 38, PAD_X = 28, PAD_TOP = 26, PAD_BOTTOM = 20, LINE_H = 26, FONT = 15, CHAR_W = 9;
 const H = BAR + PAD_TOP + LINES.length * LINE_H + PAD_BOTTOM;
 
-const len = (s) => [...s].length;
-const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const segLen = (segs) => segs.reduce((n, [t]) => n + len(t), 0);
 const tspans = (segs) => segs.map(([t, c]) => `<tspan class="${c}">${esc(t)}</tspan>`).join("");
-const sec = (t) => `${t.toFixed(2)}s`;
 
 const promptW = segLen(PROMPT) * CHAR_W;
 const css = [];
@@ -66,13 +57,13 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
 <title id="title">Sifat Ullah Sharkar · Backend Software Engineer</title>
 <desc id="desc">Animated terminal showing Sifat Ullah Sharkar's career as a git log: Created by Cocoon (RAG, tool calling, MongoDB queries 30% faster), IELTS Bangladesh (LLM essay scoring, 99.9% uptime), East West University (Operating Systems lab TA).</desc>
 <style>
-text{font:${FONT}px 'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,'DejaVu Sans Mono',monospace}
+text{font:${FONT}px ${MONO}}
 ${Object.entries(COLOURS).map(([k, v]) => `.${k}{fill:${v}}`).join("")}
 .bold{font-weight:700}.cur{fill:${COLOURS.cursor}}.title{font:600 13px 'Segoe UI',-apple-system,Ubuntu,sans-serif;fill:${COLOURS.muted}}
 .l{opacity:0}
 ${css.join("\n")}
 @keyframes show{to{opacity:1}}@keyframes hide{to{opacity:0}}@keyframes blink{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.l{opacity:1}g[class^=type]{display:none}}
+${REDUCED_MOTION}@media (prefers-reduced-motion:reduce){.l{opacity:1}g[class^=type]{display:none}}
 </style>
 <defs><clipPath id="win"><rect width="${W}" height="${H}" rx="12"/></clipPath></defs>
 <g clip-path="url(#win)">
@@ -87,7 +78,5 @@ ${body.join("\n")}
 </svg>
 `;
 
-const out = new URL("../assets/terminal.svg", import.meta.url);
-mkdirSync(new URL("../assets/", import.meta.url), { recursive: true });
-writeFileSync(out, svg);
+writeAsset("terminal.svg", svg);
 console.log(`wrote assets/terminal.svg (${W}x${H}, animation ${t.toFixed(1)}s)`);

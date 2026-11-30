@@ -8,6 +8,10 @@
   <a href="https://www.sciencedirect.com/science/article/abs/pii/S0264837724003892"><img src="https://img.shields.io/badge/Paper_·_Land_Use_Policy_2024-FF6C00?style=for-the-badge&logo=elsevier&logoColor=white" alt="Paper in Land Use Policy, 2024"></a>
 </p>
 
+<p align="center">
+  <img src="assets/flow.svg" width="100%" alt="Isometric diagram of how an LLM feature answers a question: the client app calls a Node.js API, which hands the question to an LLM agent; the agent searches a vector store (RAG), calls tools such as MongoDB and external APIs, and streams a grounded answer back with sources">
+</p>
+
 <table align="center">
   <tr>
     <td><b>Languages</b></td>
