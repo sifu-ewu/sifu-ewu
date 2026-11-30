@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "issue": 1,
+    "question": "Has Sifat worked with MongoDB and Docker in production?",
+    "answer": "Designed MongoDB schemas and indexing strategies, improving query performance by 30%. Containerised services with Docker and set up GitHub Actions deployments to Railway and Vercel.",
+    "at": "2026-11-30T18:28:35.821Z"
+  }
+]
