@@ -3,16 +3,12 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 
 // A line is either a command typed at the prompt ({ cmd }) or output ({ out: [[text, colour], ...] }).
+// This is the only place the career history appears on the profile, so keep it free of anything shown elsewhere.
 const LINES = [
-  { cmd: "whoami" },
-  { out: [["Sifat Ullah Sharkar", "bold"], [" · Backend Software Engineer at ", "text"], ["Created by Cocoon", "accent"]] },
-  { cmd: "cat stack.txt" },
-  { out: [["backend  ", "muted"], ["Node.js · TypeScript · Express · MongoDB · GraphQL", "text"]] },
-  { out: [["ai       ", "muted"], ["LLM APIs · AI agents · tool calling · MCP · RAG", "text"]] },
   { cmd: "git log --oneline --author=sifat" },
-  { out: [["9f2c1ab ", "hash"], ["feat(ai): ", "type"], ["add RAG and tool calling to client products", "text"]] },
-  { out: [["4e7d0b3 ", "hash"], ["perf(db): ", "type"], ["redesign MongoDB indexes, queries 30% faster", "text"]] },
-  { out: [["c81a6e2 ", "hash"], ["feat(llm): ", "type"], ["ship an LLM essay-scoring service for IELTS mock tests", "text"]] },
+  { out: [["a3f9c21 ", "hash"], ["(HEAD) ", "type"], ["Created by Cocoon", "accent"], [" · RAG, tool calling, MongoDB queries 30% faster", "text"]] },
+  { out: [["7d2e8b4 ", "hash"], ["IELTS Bangladesh", "accent"], [" · LLM essay scoring, 99.9% uptime for 1,000+ users", "text"]] },
+  { out: [["5c1a0f9 ", "hash"], ["East West University", "accent"], [" · Operating Systems lab TA, 60+ students a term", "text"]] },
   { cmd: "", idle: true },
 ];
 
@@ -68,7 +64,7 @@ LINES.forEach((line, i) => {
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc">
 <title id="title">Sifat Ullah Sharkar · Backend Software Engineer</title>
-<desc id="desc">Animated terminal introducing Sifat Ullah Sharkar, a backend software engineer working with Node.js, TypeScript, MongoDB, LLM APIs, AI agents and RAG.</desc>
+<desc id="desc">Animated terminal showing Sifat Ullah Sharkar's career as a git log: Created by Cocoon (RAG, tool calling, MongoDB queries 30% faster), IELTS Bangladesh (LLM essay scoring, 99.9% uptime), East West University (Operating Systems lab TA).</desc>
 <style>
 text{font:${FONT}px 'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,'DejaVu Sans Mono',monospace}
 ${Object.entries(COLOURS).map(([k, v]) => `.${k}{fill:${v}}`).join("")}
