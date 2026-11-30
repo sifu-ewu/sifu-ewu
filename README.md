@@ -15,11 +15,11 @@ I'm a **backend software engineer** at [Created by Cocoon](https://cocoon.agency
 
 ## Experience
 
-- **Software Engineer (Backend), Created by Cocoon** (London, remote) · Mar 2025 – present
+- **Software Engineer (Backend), Created by Cocoon** (London, remote) · Mar 2025 – present\
   Node.js/Express backend for a product catalogue platform (Next.js + Sanity CMS front end), LLM features with tool calling and RAG, and MongoDB indexing work that made queries 30% faster.
-- **Software Engineer, IELTS Bangladesh** (Dhaka) · Jan 2024 – Feb 2025
+- **Software Engineer, IELTS Bangladesh** (Dhaka) · Jan 2024 – Feb 2025\
   Built an LLM-based essay evaluation service that returns IELTS band scores and written feedback. Worked on subscription billing (bKash, Nagad), and kept the platform at 99.9% uptime for 1,000+ users.
-- **Graduate Teaching Assistant, East West University** · Jan 2024 – Dec 2024
+- **Graduate Teaching Assistant, East West University** · Jan 2024 – Dec 2024\
   Ran Operating Systems labs for 60+ students each semester.
 
 ## Featured projects
