@@ -3,7 +3,7 @@
 <desc id="desc">Animated terminal showing Sifat Ullah Sharkar's career as a git log: Created by Cocoon (RAG, tool calling, MongoDB queries 30% faster), IELTS Bangladesh (LLM essay scoring, 99.9% uptime), East West University (Operating Systems lab TA).</desc>
 <style>
 text{font:15px 'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,'DejaVu Sans Mono',monospace}
-.bg{fill:#0d1117}.bar{fill:#161b22}.border{fill:#30363d}.text{fill:#e6edf3}.bold{fill:#ffffff}.muted{fill:#8b949e}.accent{fill:#ffa657}.user{fill:#7ee787}.host{fill:#79c0ff}.path{fill:#d2a8ff}.hash{fill:#e3b341}.type{fill:#ff7b72}.cursor{fill:#7ee787}
+.bg{fill:#0d1117}.bar{fill:#161b22}.border{fill:#30363d}.text{fill:#e6edf3}.bold{fill:#ffffff}.muted{fill:#8b949e}.accent{fill:#ffa657}.highlight{fill:#ffd166}.user{fill:#7ee787}.host{fill:#79c0ff}.path{fill:#d2a8ff}.hash{fill:#e3b341}.type{fill:#ff7b72}.cursor{fill:#7ee787}
 .bold{font-weight:700}.cur{fill:#7ee787}.title{font:600 13px 'Segoe UI',-apple-system,Ubuntu,sans-serif;fill:#8b949e}
 .l{opacity:0}
 .l0{animation:show .01s 0.40s forwards}
@@ -16,7 +16,7 @@ text{font:15px 'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,
 .l4{animation:show .01s 3.73s forwards}
 .blink{animation:blink 1.1s steps(1) 3.73s infinite}
 @keyframes show{to{opacity:1}}@keyframes hide{to{opacity:0}}@keyframes blink{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.l{opacity:1}g[class^=type]{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}@media (prefers-reduced-motion:reduce){.l{opacity:1}g[class^=type]{display:none}}
 </style>
 <defs><clipPath id="win"><rect width="860" height="214" rx="12"/></clipPath></defs>
 <g clip-path="url(#win)">
