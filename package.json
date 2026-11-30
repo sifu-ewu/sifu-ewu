@@ -2,14 +2,12 @@
   "name": "sifu-ewu-profile",
   "private": true,
   "type": "module",
-  "description": "Generators for the profile README images, and the Ask-me-anything bot.",
+  "description": "Generators for the profile README images, and the Ask-me-anything search bot. No dependencies.",
   "scripts": {
     "build": "node scripts/build-banner.mjs && node scripts/build-flow.mjs && node scripts/build-ask.mjs",
     "ask": "node bot/ask.mjs"
   },
-  "engines": { "node": ">=22" },
-  "dependencies": {
-    "@anthropic-ai/sdk": "1.9.0",
-    "zod": "4.6.7"
+  "engines": {
+    "node": ">=22"
   }
 }

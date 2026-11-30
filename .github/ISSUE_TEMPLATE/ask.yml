@@ -1,17 +1,17 @@
 name: Ask Sifat anything
-description: Ask about Sifat's work, skills or projects. A bot answers in about a minute, using his CV and project notes.
+description: Ask about Sifat's work, skills or projects. A search bot answers in about a minute by quoting his CV and project notes.
 title: "Question"
 labels: ["ask"]
 body:
   - type: markdown
     attributes:
       value: |
-        An LLM bot answers from Sifat's CV and project notes, replies here, and closes the issue.
-        One question per person per day. On-topic questions and answers may appear on Sifat's profile.
+        A search bot (no AI) finds the lines of Sifat's CV and project notes that best match your question, quotes them here, and closes the issue.
+        Up to 3 questions per person per day. Sifat may feature good questions on his profile.
   - type: textarea
     id: question
     attributes:
       label: Your question
-      placeholder: e.g. Has Sifat built RAG systems for real products?
+      placeholder: e.g. Has Sifat worked with MongoDB?
     validations:
       required: true

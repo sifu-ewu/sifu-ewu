@@ -37,4 +37,4 @@ Tech: Bash, Git.
 
 ## This Ask-me-anything bot
 Source: https://github.com/sifu-ewu/sifu-ewu
-The bot answering this question is itself one of Sifat's projects: a GitHub Actions workflow that retrieves the most relevant parts of his CV and project notes with BM25 search, asks Claude for a short answer grounded only in those notes, replies on the issue, and updates his profile README.
+The bot answering this question is itself one of Sifat's projects: a GitHub Actions workflow that ranks the sections of his CV and project notes with BM25 search, picks the lines that best match the question, and quotes them word for word with their sources. It uses no AI and no API keys.
