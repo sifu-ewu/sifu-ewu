@@ -18,7 +18,10 @@ export function loadChunks() {
   return chunks;
 }
 
-const STOP = new Set("a an and are as at be by can did do does for from has have he his how i in is it its me of on or sifat sifats sharkar ullah tell that the this to was what when where which who with you your".split(" "));
+// Question filler ("has he worked with … in production?") carries no topic, so it never drives a match.
+const STOP = new Set(("a an and any are as at be built build by can did do does done ever experience for from good has have he his how i in is it its " +
+  "know knows me of on or production real sifat sifats sharkar ullah tell that the this to use used using was what when where which who " +
+  "with work worked working you your").split(" "));
 // Lower-case words minus stop words, with a light plural strip so "LLMs" matches "LLM".
 const tokens = (s) =>
   (s.toLowerCase().normalize("NFKD").match(/[\p{L}\p{N}]+/gu) ?? [])
@@ -54,27 +57,41 @@ export function retrieve(query, chunks, k = 4, { k1 = 1.4, b = 0.75 } = {}) {
     .slice(0, k);
 }
 
-// The lines worth quoting: from the best-matching sections, the lines that share the rarest words with
-// the question (at most `perChunk` from one section). A section heading that matches lifts all its lines.
-export function bestLines(query, chunks, { lines = 3, perChunk = 2, sections = 3 } = {}) {
+// The lines worth quoting from the best-matching sections. Lines are picked greedily so that together they
+// cover as many of the question's topics as possible ("MongoDB and Docker" gets a line for each), then by
+// match strength. A matching section heading lifts all its lines; at most `perChunk` lines per section.
+export function bestLines(query, chunks, { lines = 3, perChunk = 2, sections = 5 } = {}) {
   const idf = idfTable(chunks);
   const q = new Set(tokens(query));
-  const overlap = (text) => [...new Set(tokens(text))].filter((w) => q.has(w)).reduce((s, w) => s + idf(w), 0);
+  const terms = (text) => [...new Set(tokens(text))].filter((w) => q.has(w));
+  const weight = (ws) => ws.reduce((s, w) => s + idf(w), 0);
 
-  const byScore = (x, y) => y.score - x.score || x.order - y.order;
-  const picked = retrieve(query, chunks, sections).flatMap((chunk) => {
+  const candidates = retrieve(query, chunks, sections).flatMap((chunk) => {
     const [heading, ...body] = chunk.text.split("\n");
     // "Repo: <url>" style lines become the citation link rather than being quoted.
     const link = body.map((l) => /^(?:Repo|Notebook|Source):\s*(\S+)/.exec(l)?.[1]).find(Boolean);
-    const boost = overlap(`${chunk.id} ${heading}`) * 0.25;
+    const boost = weight(terms(`${chunk.id} ${heading}`)) * 0.25;
     return body
       .filter((l) => !/^(?:Repo|Notebook|Source):/.test(l))
       .map((l) => l.replace(/^[-*]\s*/, "").trim())
       .filter((l) => l.length > 12)
-      .map((text, order) => ({ source: chunk.id, link, text, order, score: overlap(text) + boost }))
-      .filter((l) => l.score > 0)
-      .sort(byScore)
-      .slice(0, perChunk);
+      .map((text, order) => ({
+        source: chunk.id, link, text, order, words: terms(text), score: weight(terms(text)) + boost,
+        // Lines showing real work beat summary, skills-list and "Tech:" lines when they match equally well.
+        evidence: !/› (?:Summary|Skills)$/.test(chunk.id) && !text.startsWith("Tech:"),
+      }))
+      .filter((l) => l.score > 0);
   });
-  return picked.sort(byScore).slice(0, lines);
+
+  const picked = [], covered = new Set(), perSource = new Map();
+  const gain = (l) => weight(l.words.filter((w) => !covered.has(w)));
+  while (picked.length < lines) {
+    const open = candidates.filter((l) => !picked.includes(l) && (perSource.get(l.source) ?? 0) < perChunk);
+    if (!open.length) break;
+    const next = open.sort((x, y) => gain(y) - gain(x) || y.evidence - x.evidence || y.score - x.score || x.order - y.order)[0];
+    picked.push(next);
+    next.words.forEach((w) => covered.add(w));
+    perSource.set(next.source, (perSource.get(next.source) ?? 0) + 1);
+  }
+  return picked.map(({ words, evidence, ...l }) => l);
 }
