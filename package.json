@@ -2,10 +2,9 @@
   "name": "sifu-ewu-profile",
   "private": true,
   "type": "module",
-  "description": "Generators for the profile README images, and the Ask-me-anything search bot. No dependencies.",
+  "description": "Generators for the profile README images. No dependencies.",
   "scripts": {
-    "build": "node scripts/build-banner.mjs && node scripts/build-flow.mjs && node scripts/build-ask.mjs",
-    "ask": "node bot/ask.mjs"
+    "build": "node scripts/build-banner.mjs && node scripts/build-flow.mjs"
   },
   "engines": {
     "node": ">=22"

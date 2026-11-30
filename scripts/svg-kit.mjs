@@ -68,12 +68,3 @@ export function wrap(text, max) {
   }
   return lines;
 }
-
-// Like wrap, but keeps at most `maxLines`, ending the last kept line with "…" when text was cut.
-export function clamp(text, max, maxLines) {
-  const lines = wrap(text, max);
-  if (lines.length <= maxLines) return lines;
-  const kept = lines.slice(0, maxLines);
-  kept[maxLines - 1] = `${[...kept[maxLines - 1]].slice(0, max - 1).join("").replace(/[\s,.;:]+$/, "")}…`;
-  return kept;
-}
