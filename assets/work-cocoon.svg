@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="587" viewBox="0 0 860 587" role="img" aria-labelledby="t d">
+<title id="t">What Sifat Ullah Sharkar built at Created by Cocoon: a Node.js and Express backend for a product catalogue platform, MongoDB schema and index design, Sanity CMS and GraphQL content, LLM features with tool calling and RAG, and Docker deployments through GitHub Actions</title>
+<desc id="d">Step 1: Shoppers search the product catalogue, manage their accounts and request quotes on a Next.js storefront. Every call lands on the Node.js and Express backend I built. Step 2: Products live in MongoDB. I designed the schemas and indexing strategies, which made queries 30% faster. Step 3: Content is modelled in Sanity CMS and served over GraphQL. Across 3+ projects, this cut API response times by 25%. Step 4: In client products, I integrated LLM APIs with tool calling and retrieval-augmented generation (RAG). Step 5: Services run in Docker containers, and the GitHub Actions pipelines I set up deploy them to Railway and Vercel.</desc>
+<style>
+text{font-family:'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.title{font-size:19px;font-weight:700;fill:#e6edf3}
+.label rect{fill:#1f232b;stroke:#3a404b}.label text{font-size:12px;font-weight:600;fill:#c9d1d9}
+.edge{fill:none;stroke:#4b5260;stroke-width:1.6}
+.lit{fill:none;stroke:#ffd166;stroke-width:2.2;stroke-dasharray:6 7;animation:flow .7s linear infinite}
+.packet{fill:#7ee787;stroke:#0d1117;stroke-width:1}
+.glow{fill:none;stroke:#ffd166;stroke-width:1.5;stroke-opacity:.8}
+.capbox{fill:#12151a;stroke:#262b33}.step{font-size:12px;fill:#8b949e}
+.cap{font:14.5px 'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,'Helvetica Neue',sans-serif;fill:#e6edf3}
+.dot{fill:#3d4450}.dot-on{fill:#e6edf3}
+.progress{fill:#ffd166;transform-box:fill-box;transform-origin:left;animation:progress 4.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-13}}@keyframes progress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.node{font-size:14px;font-weight:600;fill:#e6edf3}
+@keyframes k0{0%,19.6%{opacity:1}20%,100%{opacity:0}}@keyframes k1{0%,20%{opacity:0}20.4%,39.6%{opacity:1}40%,100%{opacity:0}}@keyframes k2{0%,40%{opacity:0}40.4%,59.6%{opacity:1}60%,100%{opacity:0}}@keyframes k3{0%,60%{opacity:0}60.4%,79.6%{opacity:1}80%,100%{opacity:0}}@keyframes k4{0%,80%{opacity:0}80.4%,99.6%{opacity:1}100%,100%{opacity:0}}
+.k0{opacity:0;animation:k0 21s linear infinite}.k1{opacity:0;animation:k1 21s linear infinite}.k2{opacity:0;animation:k2 21s linear infinite}.k3{opacity:0;animation:k3 21s linear infinite}.k4{opacity:0;animation:k4 21s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}@media (prefers-reduced-motion:reduce){.k0{opacity:1}.progress{display:none}}
+</style>
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#2b313b"/></pattern></defs>
+<rect x=".75" y=".75" width="858.5" height="585.5" rx="16" fill="#1a1d24" stroke="#3a404b" stroke-width="1.5"/>
+<rect x="12" y="76" width="836" height="389" rx="10" fill="url(#dots)"/>
+<rect x="229.2" y="33" width="201.8" height="26" rx="5" fill="#ffd166"/>
+<text x="28" y="52" class="title" textLength="399" lengthAdjust="spacing" xml:space="preserve">Inside my work at <tspan fill="#1c1f26">Created by Cocoon</tspan></text>
+<path d="M152.4 230 L186.4 230" class="edge"/>
+<path d="M393.6 230 L425.8 230" class="edge"/>
+<path d="M574.2 230 L606.2 230 L606.2 140 L667.6 140" class="edge"/>
+<path d="M574.2 230 L655 230" class="edge"/>
+<path d="M574.2 230 L606.2 230 L606.2 320 L646.6 320" class="edge"/>
+<path d="M356.8 400 L404.8 400" class="edge"/>
+<path d="M500 379 L500 251" class="edge"/>
+<g class="k0"><path d="M152.4 230 L186.4 230 L425.8 230" class="lit"/></g>
+<g class="k1"><path d="M574.2 230 L606.2 230 L606.2 140 L667.6 140" class="lit"/></g>
+<g class="k2"><path d="M574.2 230 L655 230" class="lit"/></g>
+<g class="k3"><path d="M574.2 230 L606.2 230 L606.2 320 L646.6 320" class="lit"/></g>
+<g class="k4"><path d="M356.8 400 L404.8 400 L500 251" class="lit"/></g>
+<g class="k0"><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="21s" repeatCount="indefinite" path="M152.4 230 L186.4 230 L425.8 230" keyPoints="0;0;1;1" keyTimes="0;0.000;0.150;1" calcMode="linear"/></g></g>
+<g class="k1"><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="21s" repeatCount="indefinite" path="M574.2 230 L606.2 230 L606.2 140 L667.6 140" keyPoints="0;0;1;1" keyTimes="0;0.200;0.350;1" calcMode="linear"/></g></g>
+<g class="k2"><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="21s" repeatCount="indefinite" path="M574.2 230 L655 230" keyPoints="0;0;1;1" keyTimes="0;0.400;0.550;1" calcMode="linear"/></g></g>
+<g class="k3"><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="21s" repeatCount="indefinite" path="M574.2 230 L606.2 230 L606.2 320 L646.6 320" keyPoints="0;0;1;1" keyTimes="0;0.600;0.750;1" calcMode="linear"/></g></g>
+<g class="k4"><g><polygon points="0,-5 9,0 0,5 -9,0" class="packet"/><animateMotion dur="21s" repeatCount="indefinite" path="M356.8 400 L404.8 400 L500 251" keyPoints="0;0;1;1" keyTimes="0;0.800;0.950;1" calcMode="linear"/></g></g>
+<g><rect x="37.6" y="209" width="114.8" height="42" rx="9" fill="#1c2029"/>
+<rect x="37.6" y="209" width="114.8" height="42" rx="9" fill="#a0a8b4" fill-opacity=".14" stroke="#a0a8b4" stroke-width="1.3"/>
+<g transform="translate(50.6 221) scale(0.75)"><g fill="none" stroke="#a0a8b4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></g></g>
+<text x="77.6" y="235" class="node">Shopper</text></g>
+<g><rect x="186.4" y="209" width="207.2" height="42" rx="9" fill="#1c2029"/>
+<rect x="186.4" y="209" width="207.2" height="42" rx="9" fill="#f07cb4" fill-opacity=".14" stroke="#f07cb4" stroke-width="1.3"/>
+<g transform="translate(199.4 221) scale(0.75)"><g fill="none" stroke="#f07cb4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></g></g>
+<text x="226.4" y="235" class="node">Next.js storefront</text></g>
+<g><rect x="425.8" y="209" width="148.4" height="42" rx="9" fill="#1c2029"/>
+<rect x="425.8" y="209" width="148.4" height="42" rx="9" fill="#8b9cff" fill-opacity=".14" stroke="#8b9cff" stroke-width="1.3"/>
+<g transform="translate(438.8 221) scale(0.75)"><g fill="none" stroke="#8b9cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></g></g>
+<text x="465.8" y="235" class="node">Express API</text></g>
+<g><rect x="667.6" y="119" width="114.8" height="42" rx="9" fill="#1c2029"/>
+<rect x="667.6" y="119" width="114.8" height="42" rx="9" fill="#63c987" fill-opacity=".14" stroke="#63c987" stroke-width="1.3"/>
+<g transform="translate(680.6 131) scale(0.75)"><g fill="none" stroke="#63c987" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/><path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></g></g>
+<text x="707.6" y="145" class="node">MongoDB</text></g>
+<g><rect x="655" y="209" width="140" height="42" rx="9" fill="#1c2029"/>
+<rect x="655" y="209" width="140" height="42" rx="9" fill="#f87171" fill-opacity=".14" stroke="#f87171" stroke-width="1.3"/>
+<g transform="translate(668 221) scale(0.75)"><g fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></g></g>
+<text x="695" y="235" class="node">Sanity CMS</text></g>
+<g><rect x="646.6" y="299" width="156.8" height="42" rx="9" fill="#1c2029"/>
+<rect x="646.6" y="299" width="156.8" height="42" rx="9" fill="#c4a3ff" fill-opacity=".14" stroke="#c4a3ff" stroke-width="1.3"/>
+<g transform="translate(659.6 311) scale(0.75)"><g fill="none" stroke="#c4a3ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></g></g>
+<text x="686.6" y="325" class="node">LLM features</text></g>
+<g><rect x="183.2" y="379" width="173.6" height="42" rx="9" fill="#1c2029"/>
+<rect x="183.2" y="379" width="173.6" height="42" rx="9" fill="#f5a35c" fill-opacity=".14" stroke="#f5a35c" stroke-width="1.3"/>
+<g transform="translate(196.2 391) scale(0.75)"><g fill="none" stroke="#f5a35c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 7.5v9M18 10.5c0 4-5 4.5-10.5 6.5"/></g></g>
+<text x="223.2" y="405" class="node">GitHub Actions</text></g>
+<g><rect x="404.8" y="379" width="190.4" height="42" rx="9" fill="#1c2029"/>
+<rect x="404.8" y="379" width="190.4" height="42" rx="9" fill="#dcc95c" fill-opacity=".14" stroke="#dcc95c" stroke-width="1.3"/>
+<g transform="translate(417.8 391) scale(0.75)"><g fill="none" stroke="#dcc95c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H8a5 5 0 1 1 1.1-9.9A6 6 0 0 1 20 11a4 4 0 0 1-2.5 8z"/></g></g>
+<text x="444.8" y="405" class="node">Railway · Vercel</text></g>
+<g class="k0"><rect x="33.6" y="205" width="122.8" height="50" rx="12" class="glow"/><rect x="182.4" y="205" width="215.2" height="50" rx="12" class="glow"/><rect x="421.8" y="205" width="156.4" height="50" rx="12" class="glow"/><g class="label"><rect x="386.8" y="177" width="226.4" height="24" rx="12"/><circle cx="400.8" cy="189" r="3.5" fill="#7ee787"/><text x="410.8" y="193">search · accounts · quotes</text></g></g>
+<g class="k1"><rect x="421.8" y="205" width="156.4" height="50" rx="12" class="glow"/><rect x="663.6" y="115" width="122.8" height="50" rx="12" class="glow"/><g class="label"><rect x="641.4" y="87" width="167.2" height="24" rx="12"/><circle cx="655.4" cy="99" r="3.5" fill="#7ee787"/><text x="665.4" y="103">queries 30% faster</text></g></g>
+<g class="k2"><rect x="421.8" y="205" width="156.4" height="50" rx="12" class="glow"/><rect x="651" y="205" width="148" height="50" rx="12" class="glow"/><g class="label"><rect x="619.2" y="259" width="211.6" height="24" rx="12"/><circle cx="633.2" cy="271" r="3.5" fill="#7ee787"/><text x="643.2" y="275">API responses 25% faster</text></g></g>
+<g class="k3"><rect x="421.8" y="205" width="156.4" height="50" rx="12" class="glow"/><rect x="642.6" y="295" width="164.8" height="50" rx="12" class="glow"/><g class="label"><rect x="641.4" y="349" width="167.2" height="24" rx="12"/><circle cx="655.4" cy="361" r="3.5" fill="#7ee787"/><text x="665.4" y="365">tool calling · RAG</text></g></g>
+<g class="k4"><rect x="179.2" y="375" width="181.6" height="50" rx="12" class="glow"/><rect x="400.8" y="375" width="198.4" height="50" rx="12" class="glow"/><rect x="421.8" y="205" width="156.4" height="50" rx="12" class="glow"/><g class="label"><rect x="460.8" y="429" width="78.4" height="24" rx="12"/><circle cx="474.8" cy="441" r="3.5" fill="#7ee787"/><text x="484.8" y="445">Docker</text></g></g>
+<rect x="24" y="479" width="812" height="84" rx="12" class="capbox"/>
+<circle cx="46" cy="531" r="3.5" class="dot"/><circle cx="60" cy="531" r="3.5" class="dot"/><circle cx="74" cy="531" r="3.5" class="dot"/><circle cx="88" cy="531" r="3.5" class="dot"/><circle cx="102" cy="531" r="3.5" class="dot"/>
+<g class="k0">
+<text x="44" y="515" class="step">Step 1 of 5</text>
+<circle cx="46" cy="531" r="3.5" class="dot-on"/>
+<text x="196" y="515.5" class="cap">Shoppers search the product catalogue, manage their accounts and request quotes on a</text><text x="196" y="536.5" class="cap">Next.js storefront. Every call lands on the Node.js and Express backend I built.</text>
+</g>
+<g class="k1">
+<text x="44" y="515" class="step">Step 2 of 5</text>
+<circle cx="60" cy="531" r="3.5" class="dot-on"/>
+<text x="196" y="515.5" class="cap">Products live in MongoDB. I designed the schemas and indexing strategies, which made</text><text x="196" y="536.5" class="cap">queries 30% faster.</text>
+</g>
+<g class="k2">
+<text x="44" y="515" class="step">Step 3 of 5</text>
+<circle cx="74" cy="531" r="3.5" class="dot-on"/>
+<text x="196" y="515.5" class="cap">Content is modelled in Sanity CMS and served over GraphQL. Across 3+ projects, this cut</text><text x="196" y="536.5" class="cap">API response times by 25%.</text>
+</g>
+<g class="k3">
+<text x="44" y="515" class="step">Step 4 of 5</text>
+<circle cx="88" cy="531" r="3.5" class="dot-on"/>
+<text x="196" y="515.5" class="cap">In client products, I integrated LLM APIs with tool calling and retrieval-augmented</text><text x="196" y="536.5" class="cap">generation (RAG).</text>
+</g>
+<g class="k4">
+<text x="44" y="515" class="step">Step 5 of 5</text>
+<circle cx="102" cy="531" r="3.5" class="dot-on"/>
+<text x="196" y="515.5" class="cap">Services run in Docker containers, and the GitHub Actions pipelines I set up deploy them</text><text x="196" y="536.5" class="cap">to Railway and Vercel.</text>
+</g>
+<rect x="24" y="560" width="812" height="3" class="progress"/>
+</svg>

@@ -4,7 +4,7 @@
   "type": "module",
   "description": "Generators for the profile README images. No dependencies.",
   "scripts": {
-    "build": "node scripts/build-banner.mjs && node scripts/build-flow.mjs"
+    "build": "node scripts/build-banner.mjs && node scripts/build-flow.mjs && node scripts/build-work.mjs"
   },
   "engines": {
     "node": ">=22"
