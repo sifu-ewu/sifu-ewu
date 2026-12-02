@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="524" viewBox="0 0 860 524" role="img" aria-labelledby="t d">
 <title id="t">Map of work built by Sifat Ullah Sharkar: Prophit, an e-learning platform, a Bengali–English RAG system, a blockchain land registry, YOLO kidney stone detection and an IELTS Reading mock test</title>
-<desc id="d">Step 1: Prophit streams Polymarket odds over WebSockets, flags probability moves of 10%+, and sends email and SMS alerts. Step 2: An e-learning platform with subscription billing (bKash, Nagad, bank transfer), progress tracking over 226+ video lessons and single-device sessions. Step 3: A Bengali–English RAG system that answers questions over PDFs, with OCR fallback, ChromaDB vector search and chat memory. Step 4: A land registry on Ethereum where Solidity contracts keep records tamper-proof. My B.Sc. thesis, published in Land Use Policy (2024). Step 5: Kidney stone detection with a YOLO model trained on medical images. Hyperparameter tuning raised precision by 15%. Step 6: An IELTS Reading mock test in React and TypeScript: a 60-minute timer, 40 questions and automatic band scoring.</desc>
+<desc id="d">Step 1: Prophit streams Polymarket odds over WebSockets, flags probability moves of 10%+, and sends email and SMS alerts. Step 2: An e-learning platform with subscription billing (bKash, Nagad, bank transfer), progress tracking over 226+ video lessons and single-device sessions. Step 3: A Bengali–English RAG system that answers questions over PDFs, with OCR fallback, ChromaDB vector search and chat memory. Step 4: A land registry on Ethereum where Solidity contracts keep records tamper-proof. My B.Sc. thesis, published in Land Use Policy (2025). Step 5: Kidney stone detection with a YOLO model trained on medical images. Hyperparameter tuning raised precision by 15%. Step 6: An IELTS Reading mock test in React and TypeScript: a 60-minute timer, 40 questions and automatic band scoring.</desc>
 <style>
 text{font-family:'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,'DejaVu Sans Mono',monospace}
 .title{font-size:19px;font-weight:700;fill:#e6edf3}
@@ -117,7 +117,7 @@ text{font-family:'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menl
 <g class="k3">
 <text x="44" y="452" class="step">Step 4 of 6</text>
 <circle cx="88" cy="468" r="3.5" class="dot-on"/>
-<text x="196" y="452.5" class="cap">A land registry on Ethereum where Solidity contracts keep records tamper-proof. My B.Sc.</text><text x="196" y="473.5" class="cap">thesis, published in Land Use Policy (2024).</text>
+<text x="196" y="452.5" class="cap">A land registry on Ethereum where Solidity contracts keep records tamper-proof. My B.Sc.</text><text x="196" y="473.5" class="cap">thesis, published in Land Use Policy (2025).</text>
 </g>
 <g class="k4">
 <text x="44" y="452" class="step">Step 5 of 6</text>

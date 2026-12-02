@@ -24,7 +24,7 @@ const STEPS = [
   { routes: [["me", "prophit"]], text: "Prophit streams Polymarket odds over WebSockets, flags probability moves of 10%+, and sends email and SMS alerts." },
   { routes: [["me", "elearn"]], text: "An e-learning platform with subscription billing (bKash, Nagad, bank transfer), progress tracking over 226+ video lessons and single-device sessions." },
   { routes: [["me", "rag"]], text: "A Bengali–English RAG system that answers questions over PDFs, with OCR fallback, ChromaDB vector search and chat memory." },
-  { routes: [["me", "land"]], text: "A land registry on Ethereum where Solidity contracts keep records tamper-proof. My B.Sc. thesis, published in Land Use Policy (2024)." },
+  { routes: [["me", "land"]], text: "A land registry on Ethereum where Solidity contracts keep records tamper-proof. My B.Sc. thesis, published in Land Use Policy (2025)." },
   { routes: [["me", "yolo"]], text: "Kidney stone detection with a YOLO model trained on medical images. Hyperparameter tuning raised precision by 15%." },
   { routes: [["me", "ielts"]], text: "An IELTS Reading mock test in React and TypeScript: a 60-minute timer, 40 questions and automatic band scoring." },
 ];

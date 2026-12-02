@@ -2,6 +2,8 @@
   <img src="assets/terminal.svg" width="100%" alt="Sifat Ullah Sharkar's career as a git log: backend engineer at Created by Cocoon (RAG, tool calling, MongoDB queries 30% faster), software engineer at IELTS Bangladesh (LLM essay scoring, 99.9% uptime), Operating Systems lab TA at East West University">
 </p>
 
+<p align="center"><b>Sifat Ullah Sharkar</b> (Sifu) · Backend &amp; AI Engineer · Dhaka, Bangladesh · <a href="https://sifu.com.bd">sifu.com.bd</a></p>
+
 <details>
 <summary><b>Inside my work at Created by Cocoon</b>: Node.js/Express catalogue backend, MongoDB indexing, Sanity CMS + GraphQL, LLM features, Docker CI/CD</summary>
 <br>
@@ -15,9 +17,11 @@
 </details>
 
 <p align="center">
+  <a href="https://sifu.com.bd"><img src="https://img.shields.io/badge/Website-sifu.com.bd-0E8F86?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website: sifu.com.bd"></a>
   <a href="https://www.linkedin.com/in/sifu-ewu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://scholar.google.com/citations?user=4t32OBEAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
   <a href="mailto:ullahsifu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.sciencedirect.com/science/article/abs/pii/S0264837724003892"><img src="https://img.shields.io/badge/Paper_·_Land_Use_Policy_2024-FF6C00?style=for-the-badge&logo=elsevier&logoColor=white" alt="Paper in Land Use Policy, 2024"></a>
+  <a href="https://doi.org/10.1016/j.landusepol.2024.107436"><img src="https://img.shields.io/badge/Paper_·_Land_Use_Policy_2025-FF6C00?style=for-the-badge&logo=elsevier&logoColor=white" alt="Paper in Land Use Policy, 2025"></a>
 </p>
 
 <p align="center">
